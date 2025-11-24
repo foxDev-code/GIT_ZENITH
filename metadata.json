@@ -1,0 +1,9 @@
+{
+  "name": "Copy of Copy of Copy of  Raksha नेत्र 8",
+  "description": "AI-powered personal safety application with auto-SOS, live tracking, and encrypted evidence recording.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}

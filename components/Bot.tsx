@@ -1,0 +1,1 @@
+// File not needed, Bot is an icon from lucide-react. Removing reference if any.
